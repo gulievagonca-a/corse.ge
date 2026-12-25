@@ -1276,6 +1276,44 @@
       ]
     },
     {
+      "id": "prod_1782242787317",
+      "name": "უნაკერო ბოდე",
+      "category": "ბოდე",
+      "description": "უნაკერო ლაზერული ბოდე",
+      "price": "54",
+      "icon": "✨",
+      "featured": false,
+      "collection": "ქალის",
+      "isSale": false,
+      "salePrice": "",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "outOfStock": [],
+      "images": [
+        "/uploads/1782242761785_WhatsApp_Image_2026-06-23_at_23.23.10.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "შავი",
+          "hex": "#1C1C1C",
+          "images": []
+        },
+        {
+          "name": "ყავისფერი",
+          "hex": "#6B3A2A",
+          "images": [
+            "/uploads/1782242770258_WhatsApp_Image_2026-06-23_at_23.23.10-2.jpeg",
+            "/uploads/1782242775967_WhatsApp_Image_2026-06-23_at_23.23.10-3.jpeg",
+            "/uploads/1782242781191_WhatsApp_Image_2026-06-23_at_23.23.11.jpeg"
+          ]
+        }
+      ]
+    },
+    {
       "id": "prod_1781897208252",
       "name": "მსხვილი ბრეტელიანი ბოდე",
       "category": "ბოდე",
@@ -1311,44 +1349,6 @@
           "name": "წითელი",
           "hex": "#C0392B",
           "images": []
-        }
-      ]
-    },
-    {
-      "id": "prod_1782242787317",
-      "name": "უნაკერო ბოდე",
-      "category": "ბოდე",
-      "description": "უნაკერო ლაზერული ბოდე",
-      "price": "54",
-      "icon": "✨",
-      "featured": false,
-      "collection": "ქალის",
-      "isSale": false,
-      "salePrice": "",
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "outOfStock": [],
-      "images": [
-        "/uploads/1782242761785_WhatsApp_Image_2026-06-23_at_23.23.10.jpeg"
-      ],
-      "colors": [
-        {
-          "name": "შავი",
-          "hex": "#1C1C1C",
-          "images": []
-        },
-        {
-          "name": "ყავისფერი",
-          "hex": "#6B3A2A",
-          "images": [
-            "/uploads/1782242770258_WhatsApp_Image_2026-06-23_at_23.23.10-2.jpeg",
-            "/uploads/1782242775967_WhatsApp_Image_2026-06-23_at_23.23.10-3.jpeg",
-            "/uploads/1782242781191_WhatsApp_Image_2026-06-23_at_23.23.11.jpeg"
-          ]
         }
       ]
     },
