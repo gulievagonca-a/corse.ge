@@ -1492,6 +1492,45 @@
       ]
     },
     {
+      "id": "prod_1791657985598",
+      "name": "უნაკერო ბოდე",
+      "category": "ბოდე",
+      "description": "ბოდე",
+      "price": "54",
+      "icon": "✨",
+      "featured": false,
+      "collection": "",
+      "isSale": false,
+      "salePrice": "",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL"
+      ],
+      "outOfStock": [],
+      "images": [
+        "/uploads/1791657930343_WhatsApp_Image_2026-10-10_at_22.44.00-4.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "შავი",
+          "hex": "#1C1C1C",
+          "images": [
+            "/uploads/1791657938992_WhatsApp_Image_2026-10-10_at_22.44.01.jpeg",
+            "/uploads/1791657952854_WhatsApp_Image_2026-10-10_at_22.44.00.jpeg",
+            "/uploads/1791657963574_WhatsApp_Image_2026-10-10_at_22.44.01-2.jpeg",
+            "/uploads/1791657980444_WhatsApp_Image_2026-10-10_at_22.37.49-2.jpeg"
+          ]
+        },
+        {
+          "name": "ყავისფერი",
+          "hex": "#6B3A2A",
+          "images": []
+        }
+      ]
+    },
+    {
       "id": "prod_1781896999549",
       "name": "ბოდე",
       "category": "ბოდე",
@@ -1599,45 +1638,6 @@
             "/uploads/1782242775967_WhatsApp_Image_2026-06-23_at_23.23.10-3.jpeg",
             "/uploads/1782242781191_WhatsApp_Image_2026-06-23_at_23.23.11.jpeg"
           ]
-        }
-      ]
-    },
-    {
-      "id": "prod_1791657985598",
-      "name": "უნაკერო ბოდე",
-      "category": "ბოდე",
-      "description": "ბოდე",
-      "price": "54",
-      "icon": "✨",
-      "featured": false,
-      "collection": "",
-      "isSale": false,
-      "salePrice": "",
-      "sizes": [
-        "S",
-        "M",
-        "L",
-        "XL"
-      ],
-      "outOfStock": [],
-      "images": [
-        "/uploads/1791657930343_WhatsApp_Image_2026-10-10_at_22.44.00-4.jpeg"
-      ],
-      "colors": [
-        {
-          "name": "შავი",
-          "hex": "#1C1C1C",
-          "images": [
-            "/uploads/1791657938992_WhatsApp_Image_2026-10-10_at_22.44.01.jpeg",
-            "/uploads/1791657952854_WhatsApp_Image_2026-10-10_at_22.44.00.jpeg",
-            "/uploads/1791657963574_WhatsApp_Image_2026-10-10_at_22.44.01-2.jpeg",
-            "/uploads/1791657980444_WhatsApp_Image_2026-10-10_at_22.37.49-2.jpeg"
-          ]
-        },
-        {
-          "name": "ყავისფერი",
-          "hex": "#6B3A2A",
-          "images": []
         }
       ]
     },
