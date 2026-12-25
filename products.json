@@ -1454,6 +1454,46 @@
       ]
     },
     {
+      "id": "prod_1782663509151",
+      "name": "მსხვილი ბრეტელიანი ბოდე",
+      "category": "ბოდე",
+      "description": "ბოდე",
+      "price": "54",
+      "icon": "✨",
+      "featured": false,
+      "collection": "ქალის",
+      "isSale": false,
+      "salePrice": "",
+      "sizes": [
+        "XXS/XS",
+        "S/M",
+        "L/XL",
+        "2XL/3XL",
+        "4XL/5XL"
+      ],
+      "outOfStock": [],
+      "images": [
+        "/uploads/1782663446166_WhatsApp_Image_2026-06-28_at_20.12.45-3.jpeg"
+      ],
+      "colors": [
+        {
+          "name": "შავი",
+          "hex": "#1C1C1C",
+          "images": []
+        },
+        {
+          "name": "წითელი",
+          "hex": "#C0392B",
+          "images": [
+            "/uploads/1782663458965_WhatsApp_Image_2026-06-28_at_20.12.45-5.jpeg",
+            "/uploads/1782663466474_WhatsApp_Image_2026-06-28_at_20.12.46.jpeg",
+            "/uploads/1782663498027_WhatsApp_Image_2026-06-28_at_20.12.46-2.jpeg",
+            "/uploads/1782663505754_WhatsApp_Image_2026-06-28_at_20.12.45-4.jpeg"
+          ]
+        }
+      ]
+    },
+    {
       "id": "prod_1780488122954",
       "name": "ტრუსი-კორსეტი",
       "category": "საცვალი",
@@ -1562,46 +1602,6 @@
             "/uploads/1798014150992_WhatsApp_Image_2026-12-22_at_22.57.22.jpg",
             "/uploads/1798014158798_WhatsApp_Image_2026-12-22_at_22.57.22-4.jpg",
             "/uploads/1798014165465_WhatsApp_Image_2026-12-22_at_22.57.22-3.jpg"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "prod_1782663509151",
-      "name": "მსხვილი ბრეტელიანი ბოდე",
-      "category": "ბოდე",
-      "description": "ბოდე",
-      "price": "54",
-      "icon": "✨",
-      "featured": false,
-      "collection": "ქალის",
-      "isSale": false,
-      "salePrice": "",
-      "sizes": [
-        "XXS/XS",
-        "S/M",
-        "L/XL",
-        "2XL/3XL",
-        "4XL/5XL"
-      ],
-      "outOfStock": [],
-      "images": [
-        "/uploads/1782663446166_WhatsApp_Image_2026-06-28_at_20.12.45-3.jpeg"
-      ],
-      "colors": [
-        {
-          "name": "შავი",
-          "hex": "#1C1C1C",
-          "images": []
-        },
-        {
-          "name": "წითელი",
-          "hex": "#C0392B",
-          "images": [
-            "/uploads/1782663458965_WhatsApp_Image_2026-06-28_at_20.12.45-5.jpeg",
-            "/uploads/1782663466474_WhatsApp_Image_2026-06-28_at_20.12.46.jpeg",
-            "/uploads/1782663498027_WhatsApp_Image_2026-06-28_at_20.12.46-2.jpeg",
-            "/uploads/1782663505754_WhatsApp_Image_2026-06-28_at_20.12.45-4.jpeg"
           ]
         }
       ]
